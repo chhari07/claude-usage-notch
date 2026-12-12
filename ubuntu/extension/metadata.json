@@ -1,0 +1,8 @@
+{
+  "uuid": "claude-usage-notch@chhari07.github.io",
+  "name": "Claude Usage Notch",
+  "description": "A notch in the top bar that shows your Claude Code limits, when they reset, and where your tokens go. Unofficial; not made by Anthropic.",
+  "shell-version": ["46"],
+  "url": "https://github.com/chhari07/claude-usage-notch",
+  "version-name": "1.0.0"
+}

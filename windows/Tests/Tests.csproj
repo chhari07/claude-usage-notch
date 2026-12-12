@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><RootNamespace>ClaudeNotch</RootNamespace></PropertyGroup>
+  <ItemGroup><Compile Include="..\Shared\*.cs" /></ItemGroup>
+</Project>

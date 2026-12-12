@@ -1,0 +1,17 @@
+.cun-text { font-family: 'Ubuntu Sans', 'Ubuntu', 'Cantarell', sans-serif; color: #ffffff; }
+.cun-mono { font-family: 'Ubuntu Sans Mono', 'Ubuntu Mono', monospace; }
+.cun-button { border-radius: 99px; background-color: #303037; padding: 0; border: none; }
+.cun-button:hover { background-color: #44444d; }
+.cun-button:focus { box-shadow: inset 0 0 0 2px #9cc0ff; }
+.cun-button.primary { background-color: #2f7bff; }
+.cun-button.primary:hover { background-color: #4b8dff; }
+.cun-button.primary:focus { box-shadow: inset 0 0 0 2px #ffffff; }
+.cun-button.tab { background-color: transparent; }
+.cun-button.tab:hover { background-color: #303037; }
+.cun-button.tab.on, .cun-button.tab.on:hover { background-color: #f4f4f6; }
+.cun-tabs { border-radius: 99px; background-color: #1d1d21; }
+.cun-card { border-radius: 15px; background-color: rgba(255,255,255,0.065); }
+.cun-card.first { background-color: rgba(255,255,255,0.12); }
+.cun-entry { border-radius: 13px; background-color: #1b1b1f; border: 1px solid #45454d; color: #ececf0;
+  padding: 0 14px; font-family: 'Ubuntu Sans', 'Cantarell', sans-serif; font-size: 14px; caret-color: #ffffff; }
+.cun-entry:focus { border: 1px solid #2f7bff; }

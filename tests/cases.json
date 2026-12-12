@@ -1,0 +1,580 @@
+[
+ {
+  "name": "no data",
+  "now": 1800000000,
+  "status": null,
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "idle",
+   "chat": null,
+   "week": null,
+   "bars": [],
+   "warn": null
+  }
+ },
+ {
+  "name": "calm",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 20000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "calm",
+   "left": "68%",
+   "right": "50m",
+   "pct": 68,
+   "level": "ok",
+   "title": "Resets in 50 min",
+   "pace": "On pace for 82% by then, so keep this speed.",
+   "reset": "08:50",
+   "barStart": "03:50",
+   "barNow": 8,
+   "week": {
+    "value": "41%",
+    "pct": 41,
+    "level": "ok",
+    "note": "Resets Monday 09:00"
+   },
+   "chat": {
+    "value": "20K",
+    "pct": 2,
+    "level": "ok",
+    "note": "Light. Nothing to do."
+   }
+  }
+ },
+ {
+  "name": "long chat",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "calm",
+   "chat": {
+    "value": "212K",
+    "pct": 21,
+    "level": "warn",
+    "note": "Long. Every reply re-reads all of it."
+   }
+  }
+ },
+ {
+  "name": "getting long",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 120000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "chat": {
+    "value": "120K",
+    "pct": 12,
+    "level": "ok",
+    "note": "Getting long. Compact at a good stopping point."
+   }
+  }
+ },
+ {
+  "name": "replying",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": true,
+   "added": 14000
+  },
+  "expect": {
+   "state": "work",
+   "right": "+14K"
+  }
+ },
+ {
+  "name": "replying, nothing new yet",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": true,
+   "added": 0
+  },
+  "expect": {
+   "state": "work",
+   "right": "50m"
+  }
+ },
+ {
+  "name": "replying wakes an old session",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799991000,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": true,
+   "added": 0
+  },
+  "expect": {
+   "state": "work"
+  }
+ },
+ {
+  "name": "old session",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799998199,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "idle"
+  }
+ },
+ {
+  "name": "warning, over pace",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 310000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 82.9,
+    "resets_at": 1800006000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "warn",
+   "left": "82%",
+   "right": "1h 40m",
+   "title": "Resets in 1 h 40 min",
+   "pace": "At this speed you'll reach the limit around 08:43.",
+   "warn": {
+    "title": "You'll reach the limit around 08:43",
+    "lines": [
+     "It resets at 09:40. This chat is 310K tokens,",
+     "so compacting makes every next reply lighter."
+    ],
+    "button": "Copy /compact",
+    "copy": "/compact"
+   }
+  }
+ },
+ {
+  "name": "warning, light chat, on pace",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 9000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 85,
+    "resets_at": 1800000600
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "warn",
+   "warn": {
+    "title": "You've used 85% of this window",
+    "lines": [
+     "It resets at 08:10. This chat is still light,",
+     "so save any big task for after the reset."
+    ],
+    "button": "OK",
+    "copy": ""
+   }
+  }
+ },
+ {
+  "name": "limit",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799991000,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 100,
+    "resets_at": 1800003360
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "stop",
+   "left": "Limit",
+   "right": "56m",
+   "level": "stop",
+   "pace": "Claude Code is paused until then."
+  }
+ },
+ {
+  "name": "just started",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 3,
+    "resets_at": 1800017700
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "calm",
+   "pace": "This window has just started.",
+   "barNow": 0
+  }
+ },
+ {
+  "name": "just reset",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 100,
+    "resets_at": 1799999998
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "fresh",
+   "left": "Reset",
+   "right": "5h",
+   "pct": 0
+  }
+ },
+ {
+  "name": "after reset",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 100,
+    "resets_at": 1799999940
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "calm",
+   "left": "0%",
+   "right": "5h",
+   "title": "A new window is ready"
+  }
+ },
+ {
+  "name": "no limits (API key)",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": null,
+   "seven_day": null
+  },
+  "stats": null,
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "state": "warn",
+   "left": "212K",
+   "right": "chat",
+   "pct": 21,
+   "week": null,
+   "title": "No limits to show yet"
+  }
+ },
+ {
+  "name": "bars and tips",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": {
+   "slots": [
+    [
+     1799984990,
+     99
+    ],
+    [
+     1799985000,
+     5
+    ],
+    [
+     1799986799,
+     5
+    ],
+    [
+     1799986800,
+     7
+    ],
+    [
+     1800000000,
+     3
+    ]
+   ],
+   "habits": {
+    "input": 1000,
+    "long": 620,
+    "returns": 24,
+    "reloaded": 2900000,
+    "prompts": 200,
+    "quick": 60,
+    "calls": 100,
+    "opus": 90
+   }
+  },
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "bars": [
+    10,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "tips": [
+    [
+     "Compact long chats",
+     "62% of your input came from chats past 200K.",
+     "/compact"
+    ],
+    [
+     "Start new tasks clean",
+     "24 returns after an hour away reloaded 2.9M tokens.",
+     "/clear"
+    ],
+    [
+     "Put follow-ups in one message",
+     "30% of your prompts came within 3 min of the last.",
+     "Copy template"
+    ],
+    [
+     "Use Sonnet for small fixes",
+     "Opus handled 90% of your calls.",
+     "/model sonnet"
+    ]
+   ]
+  }
+ },
+ {
+  "name": "good habits",
+  "now": 1800000000,
+  "status": {
+   "updated_at": 1799999995,
+   "model": "Opus 5.5",
+   "chat_tokens": 212000,
+   "chat_size": 1000000,
+   "five_hour": {
+    "used_percentage": 68,
+    "resets_at": 1800003000
+   },
+   "seven_day": {
+    "used_percentage": 41,
+    "resets_at": 1800262800
+   }
+  },
+  "stats": {
+   "slots": [],
+   "habits": {
+    "input": 1000,
+    "long": 10,
+    "returns": 1,
+    "reloaded": 2900000,
+    "prompts": 200,
+    "quick": 3,
+    "calls": 100,
+    "opus": 5
+   }
+  },
+  "work": {
+   "active": false,
+   "added": 0
+  },
+  "expect": {
+   "tips": []
+  }
+ }
+]
